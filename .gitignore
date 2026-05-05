@@ -1,0 +1,26 @@
+# Secrets and local env
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE / tooling
+.cursor/
+.forge/
+
+# Node (if added later)
+node_modules/
+
+# Logs
+*.log
+
+# Empty placeholder in repo root (not frontend app)
+/app/
